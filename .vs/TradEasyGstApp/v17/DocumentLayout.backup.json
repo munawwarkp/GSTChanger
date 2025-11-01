@@ -1,0 +1,264 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\TradEasy\\TradEasyGstApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|E:\\TradEasy\\TradEasyGstApp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|E:\\TradEasy\\TradEasyGstApp\\viewmodels\\mainviewmodel.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|solutionrelative:viewmodels\\mainviewmodel.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|E:\\TradEasy\\TradEasyGstApp\\viewmodels\\productviewmodel.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|solutionrelative:viewmodels\\productviewmodel.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|e:\\tradeasy\\tradeasygstapp\\viewmodels\\selectableitemviewmodel.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|solutionrelative:viewmodels\\selectableitemviewmodel.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|E:\\TradEasy\\TradEasyGstApp\\mainwindow.xaml.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|solutionrelative:mainwindow.xaml.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|E:\\TradEasy\\TradEasyGstApp\\viewmodels\\relaycommand.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|solutionrelative:viewmodels\\relaycommand.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|E:\\TradEasy\\TradEasyGstApp\\application.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|solutionrelative:application.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|E:\\TradEasy\\TradEasyGstApp\\application.xaml.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|solutionrelative:application.xaml.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|E:\\TradEasy\\TradEasyGstApp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|E:\\TradEasy\\TradEasyGstApp\\t4templates\\product.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|solutionrelative:t4templates\\product.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|E:\\TradEasy\\TradEasyGstApp\\models\\item.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|solutionrelative:models\\item.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|E:\\TradEasy\\TradEasyGstApp\\t4templates\\tradeasymodel.context.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|solutionrelative:t4templates\\tradeasymodel.context.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|E:\\TradEasy\\TradEasyGstApp\\t4templates\\tradeasymodel.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|solutionrelative:t4templates\\tradeasymodel.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|E:\\TradEasy\\TradEasyGstApp\\edmx\\tradeasymodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{5A10E977-AB79-4A8D-836E-1FE35D0530CA}|TradEasyGstApp.vbproj|solutionrelative:edmx\\tradeasymodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\munaw\\AppData\\Local\\Temp\\.vsdbgsrc\\3cf7aa25adec1e874c877639b14aa5aff59f50842ab1e5c741bb3754d4524249\\ItemCollection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\TradEasy\\TradEasyGstApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "E:\\TradEasy\\TradEasyGstApp\\MainWindow.xaml*",
+              "RelativeToolTip": "MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-27T20:10:16.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainViewModel.vb",
+              "DocumentMoniker": "E:\\TradEasy\\TradEasyGstApp\\ViewModels\\MainViewModel.vb",
+              "RelativeDocumentMoniker": "ViewModels\\MainViewModel.vb",
+              "ToolTip": "E:\\TradEasy\\TradEasyGstApp\\ViewModels\\MainViewModel.vb",
+              "RelativeToolTip": "ViewModels\\MainViewModel.vb",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAUwJMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-28T07:10:29.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.vb",
+              "DocumentMoniker": "E:\\TradEasy\\TradEasyGstApp\\MainWindow.xaml.vb",
+              "RelativeDocumentMoniker": "MainWindow.xaml.vb",
+              "ToolTip": "E:\\TradEasy\\TradEasyGstApp\\MainWindow.xaml.vb",
+              "RelativeToolTip": "MainWindow.xaml.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-28T05:59:29.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductViewModel.vb",
+              "DocumentMoniker": "E:\\TradEasy\\TradEasyGstApp\\ViewModels\\ProductViewModel.vb",
+              "RelativeDocumentMoniker": "ViewModels\\ProductViewModel.vb",
+              "ToolTip": "E:\\TradEasy\\TradEasyGstApp\\ViewModels\\ProductViewModel.vb",
+              "RelativeToolTip": "ViewModels\\ProductViewModel.vb",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-30T08:46:29.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RelayCommand.vb",
+              "DocumentMoniker": "E:\\TradEasy\\TradEasyGstApp\\ViewModels\\RelayCommand.vb",
+              "RelativeDocumentMoniker": "ViewModels\\RelayCommand.vb",
+              "ToolTip": "E:\\TradEasy\\TradEasyGstApp\\ViewModels\\RelayCommand.vb",
+              "RelativeToolTip": "ViewModels\\RelayCommand.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-28T14:02:35.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SelectableItemViewModel.vb",
+              "DocumentMoniker": "E:\\TradEasy\\TradEasyGstApp\\ViewModels\\SelectableItemViewModel.vb",
+              "RelativeDocumentMoniker": "ViewModels\\SelectableItemViewModel.vb",
+              "ToolTip": "E:\\TradEasy\\TradEasyGstApp\\ViewModels\\SelectableItemViewModel.vb",
+              "RelativeToolTip": "ViewModels\\SelectableItemViewModel.vb",
+              "ViewState": "AgIAACAAAAAAAAAAAAAQwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-30T05:23:09.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Application.xaml",
+              "DocumentMoniker": "E:\\TradEasy\\TradEasyGstApp\\Application.xaml",
+              "RelativeDocumentMoniker": "Application.xaml",
+              "ToolTip": "E:\\TradEasy\\TradEasyGstApp\\Application.xaml",
+              "RelativeToolTip": "Application.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T12:00:44.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Application.xaml.vb",
+              "DocumentMoniker": "E:\\TradEasy\\TradEasyGstApp\\Application.xaml.vb",
+              "RelativeDocumentMoniker": "Application.xaml.vb",
+              "ToolTip": "E:\\TradEasy\\TradEasyGstApp\\Application.xaml.vb",
+              "RelativeToolTip": "Application.xaml.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-28T16:21:34.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\TradEasy\\TradEasyGstApp\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "E:\\TradEasy\\TradEasyGstApp\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-30T12:02:11.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Product.vb",
+              "DocumentMoniker": "E:\\TradEasy\\TradEasyGstApp\\T4Templates\\Product.vb",
+              "RelativeDocumentMoniker": "T4Templates\\Product.vb",
+              "ToolTip": "E:\\TradEasy\\TradEasyGstApp\\T4Templates\\Product.vb",
+              "RelativeToolTip": "T4Templates\\Product.vb",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-28T18:47:36.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Item.vb",
+              "DocumentMoniker": "E:\\TradEasy\\TradEasyGstApp\\Models\\Item.vb",
+              "RelativeDocumentMoniker": "Models\\Item.vb",
+              "ToolTip": "E:\\TradEasy\\TradEasyGstApp\\Models\\Item.vb",
+              "RelativeToolTip": "Models\\Item.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-30T05:16:48.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TradEasyModel.Context.vb",
+              "DocumentMoniker": "E:\\TradEasy\\TradEasyGstApp\\T4Templates\\TradEasyModel.Context.vb",
+              "RelativeDocumentMoniker": "T4Templates\\TradEasyModel.Context.vb",
+              "ToolTip": "E:\\TradEasy\\TradEasyGstApp\\T4Templates\\TradEasyModel.Context.vb",
+              "RelativeToolTip": "T4Templates\\TradEasyModel.Context.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-30T04:35:14.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TradEasyModel.edmx [Diagram1]",
+              "DocumentMoniker": "E:\\TradEasy\\TradEasyGstApp\\EDMX\\TradEasyModel.edmx",
+              "RelativeDocumentMoniker": "EDMX\\TradEasyModel.edmx",
+              "ToolTip": "E:\\TradEasy\\TradEasyGstApp\\EDMX\\TradEasyModel.edmx [Diagram1]",
+              "RelativeToolTip": "EDMX\\TradEasyModel.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-10-29T03:47:28.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TradEasyModel.vb",
+              "DocumentMoniker": "E:\\TradEasy\\TradEasyGstApp\\T4Templates\\TradEasyModel.vb",
+              "RelativeDocumentMoniker": "T4Templates\\TradEasyModel.vb",
+              "ToolTip": "E:\\TradEasy\\TradEasyGstApp\\T4Templates\\TradEasyModel.vb",
+              "RelativeToolTip": "T4Templates\\TradEasyModel.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-10-28T11:43:51.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ItemCollection.cs",
+              "DocumentMoniker": "C:\\Users\\munaw\\AppData\\Local\\Temp\\.vsdbgsrc\\3cf7aa25adec1e874c877639b14aa5aff59f50842ab1e5c741bb3754d4524249\\ItemCollection.cs",
+              "ToolTip": "C:\\Users\\munaw\\AppData\\Local\\Temp\\.vsdbgsrc\\3cf7aa25adec1e874c877639b14aa5aff59f50842ab1e5c741bb3754d4524249\\ItemCollection.cs [Read Only]",
+              "ViewState": "AgIAAI8FAAAAAAAAAADwv54FAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T17:27:42.004Z",
+              "EditorCaption": " [Read Only]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
